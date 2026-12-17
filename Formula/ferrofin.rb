@@ -1,8 +1,8 @@
 class Ferrofin < Formula
   desc "Desktop client for Jellyfin"
   homepage "https://github.com/genericJE/ferrofin"
-  url "https://github.com/genericJE/ferrofin/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "137ace2f74bd76fc70496418a8a7cda8e7876a8d9a6a29707efbf95837752bba"
+  url "https://github.com/genericJE/ferrofin/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "d63af520fcf0455bd0ceffc627882f55da2ee4694cf4b369d8b30e389c515021"
   license "GPL-3.0-or-later"
 
   depends_on "rust" => :build
