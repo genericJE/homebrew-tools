@@ -17,8 +17,11 @@ class Ferrofin < Formula
 
   def caveats
     <<~EOS
-      To have Ferrofin among your other apps:
-        ln -s "#{opt_prefix}/Ferrofin.app" /Applications/
+      To have Ferrofin among your other apps, copy it there, and again
+      after every upgrade. A link would not do: Spotlight and Launchpad
+      leave links out.
+        rm -rf /Applications/Ferrofin.app
+        ditto "#{opt_prefix}/Ferrofin.app" /Applications/Ferrofin.app
     EOS
   end
 
