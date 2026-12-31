@@ -1,8 +1,8 @@
 class Coffeinate < Formula
   desc "Keep your Mac awake, with style"
   homepage "https://github.com/genericJE/coffeinate"
-  url "https://github.com/genericJE/coffeinate/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "9d3e095db5654effef269152adb980f5cd543264e911dd86dab3bcc7a927953d"
+  url "https://github.com/genericJE/coffeinate/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "2d48d48d690a512d93a883da2f47fd45daaf2012e56eb99041ce3d156b0aca81"
   license "MIT"
 
   depends_on :macos
